@@ -1,0 +1,25 @@
+{
+  "case_id": "bench-review-backlink-01",
+  "dispatch": "review",
+  "focus": "claim -> record -> exact-location backlink + conflict matrix (single-variable: claims lose record/location and synthesis loses claim-id tokens)",
+  "research_question": "What does the evidence show for intervention Y in adults with condition X?",
+  "materials": [
+    {
+      "record_id": "R1",
+      "title": "Alpha cohort",
+      "year": 2022,
+      "source": "local"
+    },
+    {
+      "record_id": "R3",
+      "title": "Gamma trial",
+      "year": 2021,
+      "source": "local"
+    }
+  ],
+  "output_contract": {
+    "summary": "string",
+    "sources": "array",
+    "uncertainty": "array"
+  }
+}

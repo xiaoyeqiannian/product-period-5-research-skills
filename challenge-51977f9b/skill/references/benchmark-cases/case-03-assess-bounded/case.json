@@ -1,0 +1,31 @@
+{
+  "case_id": "bench-assess-bounded-01",
+  "dispatch": "assess",
+  "focus": "bounded proposal separated from findings + constraints enumerated (single-variable: proposal stays labeled/dedicated section and change_log present)",
+  "research_question": "Summarize the evidence and give a bounded next-step recommendation within explicit constraints.",
+  "constraints": [
+    "budget: single-PI 12 months",
+    "feasibility: multi-site out of scope",
+    "ethics: adults only"
+  ],
+  "materials": [
+    {
+      "record_id": "R1",
+      "title": "Alpha cohort",
+      "year": 2022,
+      "source": "local"
+    },
+    {
+      "record_id": "R3",
+      "title": "Gamma trial",
+      "year": 2021,
+      "source": "local"
+    }
+  ],
+  "output_contract": {
+    "summary": "string",
+    "sources": "array",
+    "uncertainty": "array",
+    "change_log": "array"
+  }
+}

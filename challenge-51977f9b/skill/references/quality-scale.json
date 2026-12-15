@@ -1,0 +1,62 @@
+{
+  "_template": "quality-scale.json — reusable dimension-based quality appraisal scale. Fill per case; never ship placeholders as a case result.",
+  "scale_version": "0.2.0",
+  "grade_levels": {
+    "high": "methods adequate to the question and the reported direction is trustworthy for this use",
+    "moderate": "some limitation that weakens but does not invert the conclusion",
+    "low": "serious limitation; result is suggestive only",
+    "unclear": "insufficient information to grade — do NOT upgrade to a positive rating without evidence"
+  },
+  "dimensions": [
+    {
+      "id": "design_fit",
+      "label": "研究设计匹配度",
+      "question": "研究设计是否能回答纳入该研究所要回答的问题？",
+      "rating": "<high|moderate|low|unclear>",
+      "basis": "<why, in one sentence>",
+      "evidence_location": "<page/section/table/figure, or 'not stated'>"
+    },
+    {
+      "id": "sampling_selection",
+      "label": "抽样/选择偏倚",
+      "question": "对象选择与样本量能否支持结论，是否存在明显选择偏倚？",
+      "rating": "<high|moderate|low|unclear>",
+      "basis": "<why>",
+      "evidence_location": "<location>"
+    },
+    {
+      "id": "measurement",
+      "label": "测量/暴露与结局",
+      "question": "暴露与结局的测量是否有效、一致、可复核？",
+      "rating": "<high|moderate|low|unclear>",
+      "basis": "<why>",
+      "evidence_location": "<location>"
+    },
+    {
+      "id": "analysis",
+      "label": "分析充分性",
+      "question": "统计/分析方法是否合适，是否有缺失数据或混杂未处理的明显风险？",
+      "rating": "<high|moderate|low|unclear>",
+      "basis": "<why>",
+      "evidence_location": "<location>"
+    },
+    {
+      "id": "reporting_completeness",
+      "label": "报告完整性",
+      "question": "报告是否足以复算主要结局与排除理由？",
+      "rating": "<high|moderate|low|unclear>",
+      "basis": "<why>",
+      "evidence_location": "<location>"
+    },
+    {
+      "id": "conflicts_of_interest",
+      "label": "利益冲突",
+      "question": "是否声明资助/利益冲突并合理？",
+      "rating": "<high|moderate|low|unclear>",
+      "basis": "<why>",
+      "evidence_location": "<location>"
+    }
+  ],
+  "aggregation_rule": "总体质量等级取各维度最低 rating（短板原则）；每个维度必须给出 basis 与依据位置，缺信息记 unclear，不得以正向分代替缺失信息。总体等级应在结论中说明它如何影响对该研究证据的采信程度。",
+  "grade_effect_on_conclusion": "<说明低/中/高质量分别如何影响后文结论与证据冲突的判定>"
+}

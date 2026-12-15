@@ -1,0 +1,2 @@
+conflict_id,claim_id,outcome_theme,record_a,record_b,direction_a,direction_b,conflict_type,resolution,resolution_rationale,evidence_location_a,evidence_location_b,confidence
+CF-1,C2,effect magnitude,R1,R3,positive (small),positive (larger),magnitude-disagreement,retain-both,design differs (cohort vs RCT); no shared statistical comparison,R1 p3-5,R3 p2-4,low

@@ -1,0 +1,31 @@
+{
+  "case_id": "bench-screen-dual-01",
+  "status": "complete",
+  "summary": "Prospective dual-reviewer screen of 4 synthetic records; final included set = {R1, R3}.",
+  "protocol_path": "protocol.json",
+  "screening_path": "screening.csv",
+  "evidence_matrix_path": "evidence_matrix.csv",
+  "claims_path": "claims.jsonl",
+  "synthesis_path": "synthesis.md",
+  "sources": [
+    "local synthetic"
+  ],
+  "uncertainty": [
+    "R4 disagreement adjudicated to exclude (E-4)"
+  ],
+  "change_log": [
+    "initial synthetic run"
+  ],
+  "counts": {
+    "screened": 4,
+    "included": 2,
+    "evidence_rows": 2,
+    "claims": 2,
+    "screening_agreement": {
+      "records_with_dual_review": 4,
+      "agreements": 3,
+      "disagreements": 1,
+      "adjudicated": 1
+    }
+  }
+}

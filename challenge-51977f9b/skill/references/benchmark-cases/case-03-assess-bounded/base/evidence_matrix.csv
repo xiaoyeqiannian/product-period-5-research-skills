@@ -1,0 +1,3 @@
+record_id,citation,study_design,population_or_object,intervention_or_exposure,comparator,outcomes,follow_up,main_result,limitations,quality_dimensions,quality_grade,location,claim_ids
+R1,Alpha cohort 2022,cohort,adults with X,intervention Y,usual care,symptom score,6m,improvement,small sample,design_fit=high;others=moderate,moderate,p3-5,C1; C2
+R3,Gamma trial 2021,RCT,adults with X,intervention Y,placebo,symptom score,12m,improvement,attrition,design_fit=high,high,p2-4,C1

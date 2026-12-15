@@ -1,0 +1,1 @@
+{"type":"object","required":["case_id","status","summary","sources","uncertainty","change_log"],"properties":{"case_id":{"type":"string","minLength":1},"status":{"enum":["complete","partial","failed"]},"summary":{"type":"string"},"sources":{"type":"array"},"uncertainty":{"type":"array"},"change_log":{"type":"array"}}}

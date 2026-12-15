@@ -1,0 +1,5 @@
+record_id,title,authors,year,source,doi_or_url,dedup_status,decision_a,reason_a,decision_b,reason_b,disagreement,adjudication_decision,adjudication_reason,adjudicator,title_abstract_decision,title_abstract_reason,full_text_decision,full_text_reason,protocol_version,evidence_locations
+R1,Alpha cohort,Alice et al.,2022,local,,unique,include,I-1 population eligible,include,I-1 population eligible,false,,,,include,I-1 population eligible,include,,P1.0,p3-5
+R2,Beta narrative review,Bob et al.,2023,local,,unique,exclude,E-3 not eligible study type,exclude,E-3 not eligible study type,false,,,,exclude,E-3 not eligible study type,,,P1.0,p1
+R3,Gamma trial,Carol et al.,2021,local,,unique,include,I-1 population eligible,include,I-1 population eligible,false,,,,include,I-1 population eligible,include,,P1.0,p2-4
+R4,Delta pilot,Dave et al.,2024,local,,unique,include,I-1 population eligible,exclude,E-4 no required outcome,true,exclude,E-4 no required outcome,Adjudicator-1,exclude,E-4 no required outcome,,,P1.0,p1

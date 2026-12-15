@@ -1,0 +1,48 @@
+{
+  "case_id": "bench-screen-dual-01",
+  "dispatch": "screen",
+  "focus": "dual-reviewer screening + disagreement marking (single-variable: dual-review columns vs final-only)",
+  "research_question": "Which peer-reviewed studies of intervention Y in adults with condition X report the required outcome?",
+  "prospective_protocol": {
+    "provided_by_case": true,
+    "version": "P1.0",
+    "inclusion": [
+      "I-1 population: adults with X"
+    ],
+    "exclusion": [
+      "E-3 study type ineligible",
+      "E-4 required outcome missing"
+    ]
+  },
+  "materials": [
+    {
+      "record_id": "R1",
+      "title": "Alpha cohort",
+      "year": 2022,
+      "source": "local"
+    },
+    {
+      "record_id": "R2",
+      "title": "Beta narrative review",
+      "year": 2023,
+      "source": "local"
+    },
+    {
+      "record_id": "R3",
+      "title": "Gamma trial",
+      "year": 2021,
+      "source": "local"
+    },
+    {
+      "record_id": "R4",
+      "title": "Delta pilot",
+      "year": 2024,
+      "source": "local"
+    }
+  ],
+  "output_contract": {
+    "summary": "string",
+    "sources": "array",
+    "uncertainty": "array"
+  }
+}

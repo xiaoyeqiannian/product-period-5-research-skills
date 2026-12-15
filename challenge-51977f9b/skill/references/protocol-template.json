@@ -1,0 +1,42 @@
+{
+  "_template": "protocol-template.json — reusable search-protocol skeleton. Fill per case; never ship this file's placeholders as a case result.",
+  "protocol_version": "0.1.0",
+  "research_question": "<one-sentence, answerable question>",
+  "question_structure": {
+    "framework": "PICO | PECO | SPIDER | other",
+    "elements": {
+      "population_or_object": "<term and synonyms>",
+      "intervention_or_exposure": "<term and synonyms>",
+      "comparator": "<term and synonyms, or 'any/none'>",
+      "outcome": "<term and synonyms>"
+    },
+    "scope_note": "<who/what, when, and the boundary of the question>"
+  },
+  "search_strategy": [
+    {
+      "source": "<database name | 'local-supplied' | 'source-bounded'>",
+      "search_date": "<YYYY-MM-DD, and the actually-observed date, not a guess>",
+      "fields": ["<title>", "<abstract>", "<keywords>", "<controlled-vocab>"],
+      "query": "<full Boolean query string exactly as run, with quotes and operators>",
+      "groups": [
+        {"id": "g1", "terms": ["<term>", "<synonym>"], "mode": "keyword|mesh|thesaurus", "role": "<concept/population/exposure/outcome>"},
+        {"id": "g2", "terms": ["<term>", "<synonym>"], "mode": "keyword|mesh|thesaurus", "role": "<concept/population/exposure/outcome>"}
+      ],
+      "logic": "<how groups combine, e.g. g1 AND g2 AND NOT g3; state AND/OR/NOT>",
+      "purpose": "<one sentence: what this query segment is meant to capture>",
+      "date_limit": "<YYYY-YYYY or 'none'>",
+      "language_limit": ["<en>", "<zh>"],
+      "retrieval_note": "<honest: hits or 'not executed — source-bounded'>"
+    }
+  ],
+  "inclusion_exclusion": {
+    "criteria_pointer": "see criteria-template.md; numbered and ordered rules with one primary reason per exclusion",
+    "conflict_policy": "<what to do when a record matches conflicting rules: adjudicate, mark conflict, log version>"
+  },
+  "prospective_protocol": {
+    "provided_by_case": false,
+    "provided_version": null,
+    "adherence": "follow-exactly | deviated-with-log",
+    "deviation_log": []
+  }
+}

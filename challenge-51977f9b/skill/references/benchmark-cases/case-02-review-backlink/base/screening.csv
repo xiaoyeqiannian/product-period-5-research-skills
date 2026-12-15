@@ -1,0 +1,3 @@
+record_id,title,authors,year,source,doi_or_url,dedup_status,decision_a,reason_a,decision_b,reason_b,disagreement,adjudication_decision,adjudication_reason,adjudicator,title_abstract_decision,title_abstract_reason,full_text_decision,full_text_reason,protocol_version,evidence_locations
+R1,Alpha cohort,Alice et al.,2022,local,,unique,include,I-1 population eligible,include,I-1 population eligible,false,,,,include,I-1 population eligible,include,,P1.0,p3-5
+R3,Gamma trial,Carol et al.,2021,local,,unique,include,I-1 population eligible,include,I-1 population eligible,false,,,,include,I-1 population eligible,include,,P1.0,p2-4
