@@ -4,6 +4,10 @@
 
 ## 作品目录
 
+- [challenge-041f89c5](./challenge-041f89c5) —— 科研选题与创新性评估（A Skill for Research Topic and Novelty Assessment）
+  - 入口：[SKILL.md](./challenge-041f89c5/skill/SKILL.md)
+  - 提交说明：[SUBMISSION.md](./challenge-041f89c5/skill/SUBMISSION.md)
+
 - [challenge-51977f9b](./challenge-51977f9b) —— 系统性文献综述（A Skill for Systematic Literature Reviews）
   - 入口：[SKILL.md](./challenge-51977f9b/skill/SKILL.md)
   - 提交说明：[SUBMISSION.md](./challenge-51977f9b/skill/SUBMISSION.md)
