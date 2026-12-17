@@ -8,4 +8,8 @@
   - 入口：[SKILL.md](./challenge-51977f9b/skill/SKILL.md)
   - 提交说明：[SUBMISSION.md](./challenge-51977f9b/skill/SUBMISSION.md)
 
+- [agent-f8fb8bda](./agent-f8fb8bda) —— 深度研究（A Skill for Deep Research and Literature Evidence Synthesis）
+  - 入口：[SKILL.md](./agent-f8fb8bda/skill/SKILL.md)
+  - 提交说明：[SUBMISSION.md](./agent-f8fb8bda/skill/SUBMISSION.md)
+
 每个目录即该题的一次正式提交（Skill 包），与平台提交的 `/app/output` 内容一致。
